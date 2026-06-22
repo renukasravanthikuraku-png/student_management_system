@@ -1,7 +1,7 @@
 # Student Management System
 
 ## Project Description
-This is a Student Management System developed using Python.
+Python-based Student Management System for managing student records.
 
 ## Features
 - Add Student
